@@ -1,0 +1,1208 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');  /* google font theke import embede code neya hoyeche */
+
+/* sompurno website e font family use korar jonno eta bebohar kora hoyeche */
+*{
+font-family: "Outfit", sans-serif;  /* sompurno website e ei font     ti use hobe sejonno ei code ti bebohar kora hoyeche */
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+  /* Header Section */
+header {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 1.5rem 4rem; /* padding upore niche dane bame */
+    position: fixed;   /* scrole korle header fixed upore thakbe */
+    width: 100%;      /* ebar full jayga niye nibe */
+    top: 0;
+    z-index: 100;  /* pore kuno position use korle eta upore thakbe */
+    backdrop-filter: blur (10px);
+    border-bottom: rgba(255, 255, 255, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; /* items gulo ekek jayegye jabe */
+    align-items: center; /* items upore niche theke center e ashbe */
+    max-width: 1440px; /* responsive er jonno kaje lagbe */
+    margin: 0 auto; /* items fulo center borabor thakbe */
+}
+
+.logo img {
+    height: 70px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: white;
+    margin: 0 10px; /* upore niche 0 dane bame 10px sore jabe */
+}
+
+.social-icons i {
+    font-size: 1.3rem;
+}
+
+.social-icons i:hover {
+    transform: scale(1.3);  /* scaling hoye ektu boro kore dekhabe */
+    transition: all ease-in 0.3ms; /* sundor effect er maddhome boro kore dekhabe hover korle */
+    color: #4BAF47;
+}
+
+.menu-links a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-right i {
+    font-size: 1.3rem;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-right i:hover {
+    transform: scale(1.3);  /* scaling hoye ektu boro kore dekhabe */
+    transition: all ease-in 0.3ms;
+    color: #4BAF47;
+}
+
+.contact-num {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 7px;
+}
+
+.contact-num img {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+}
+
+  /* Hero Section */
+
+.hero {
+    width: 100%;    /* dane bame */
+    height: 100vh;  /* upore niche */
+    background: url(images/hero.png) no-repeat center center/cover;
+    position: relative;
+}
+
+.hero::before {
+    content: ''; /* content e kuno change korbona */
+    position: absolute; /* jehetu eta upore thakbe */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* deep vibe color */
+}
+
+  /* Organic Section */
+.organic-content {
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+}
+
+.organic-image {
+    display: flex;
+    justify-content: right; /*eta responsive er jonno bebohar */
+}
+
+.organic-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.organic-text {
+    width: 38%;
+}
+
+.organic-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.organic-text p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.quality {
+    margin-bottom: 30px;
+}
+
+.quality-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.quality-item i {
+    color: white;
+    width: 20px;
+    height: 20px;
+    background-color: #4BAF47;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.discover {
+    padding: 11px 29px;
+    background-color: #F7C35F;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.discover:hover {
+    background-color: #be9547;
+}
+
+.product-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    height: 350px;
+    border-radius: 8px;
+    justify-content: center;
+    padding: 10px 30px;
+    box-shadow: 0px 1px 21px 2px rgba(0, 0, 0, 0.1);
+}
+
+.icon-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+  /* Choose Section */
+.choose-section {
+    display: flex;
+    width: 100%;
+}
+
+.choose-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* upore nicher theke majhkhane ashbe */
+    align-items: end;        /* niche chole jabe */
+    padding: 8rem 5rem;   /* upore niche dane bame somoporiman */
+    width: 50%;   /* choose-section theke 50% jayega nibe choose-list section */
+    background: #4BAF47;
+}
+
+.feature {
+    display: flex;
+    width: 600px;
+    justify-content: right;
+    gap: 15px;  /* protita element e 15px kore faka hobe */
+    margin-bottom: 30px;
+    color: white;
+}
+
+.feature i {
+    font-size: 23px;
+    color: white;
+}
+
+.feature-text h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.feature-text {
+    line-height: 1.6;
+    opacity: 0.9;  /* lekhar color opacity kome 0.9 hobe */
+}
+
+.stats-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+.subtitle {
+    color: #4BAF47;
+    font-weight: 500;
+    display: block; /* sompurno jayega jure obosthan korbe */
+    margin-bottom: 15px;
+}
+
+.stats-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    line-height: 1.2;
+}
+
+.stat-video {
+    display: flex;
+    gap: 4rem;
+}
+
+.growth {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.growth-item h1 {
+    font-size: 5rem;
+    color: #F7C35F;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.growth-item p {
+    color: #666;
+}
+
+.video {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 59px;
+    height: 59px;
+    background: #F7C35F;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transform: translate(-50%, -50%); /* upore uthe asbe icon */
+    transition: transform 0.3s ease;
+}
+
+.play-btn i {
+    color: white;
+    font-size: 23px;
+    margin-left: 4px;
+}
+
+.play-btn:hover {
+    transform: translate(-50%, -50%); scale: 1.1; /* scale korar karone hover korle ektu boro hobe */
+}
+
+  /* Choose Section */
+.products-section {
+    padding: 100px 5%;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.products-section h1 {
+    font-size: 4rem;
+    color: #4BAF47;
+    margin-bottom: 50px;
+    line-height: 1.2;
+}
+
+.products-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.cards {
+    display: flex;
+    width: 370px;
+    height: 390px;
+    flex-direction: column;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cards img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.cards:hover img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    background: #4BAF47;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -45px auto 15px;
+}
+
+.icon-box i {
+    color: white;
+    font-size: 23px;
+}
+
+.card-content h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+  /* Timeline Section */
+.timeline-section {
+    padding: 100px 5% ;
+}
+
+.timeline-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.timeline-header h2 {
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+
+.timeline-header p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.timeline {
+    display: flex;
+    width: 80%;
+    justify-content: space-between; /* somoporiman jayega niye item boshe jabe */
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #1F4E3D;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;    /* jehetu upore thakbe sejonno z index value 1 */
+}
+
+.timeline-item::before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    background: #1F4E3D;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.year {
+    font-size: 4rem;
+    font-weight: 600;
+    color: #1F4E3D;
+    margin-bottom: 5px;
+}
+
+.event {
+    color: #666;
+    font-size: 14px;
+}
+
+.farmers {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+
+.farmer-card {
+    position: relative;
+    width: 300px;
+}
+
+.farmer-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; /* object fit cover korar jonno lomba pic cover hoyeche */
+    border-radius: 15px;
+    transition: transform 0.3s ease; /* hover effect add korle kaj korbe */
+}
+
+.farmer-card:hover img {
+    transform: scale(1.1); /* ei hover effect koraye img boro kore dekhabe */
+}
+
+.farmer-info {
+    position: absolute; /* position absolute deyer karone sorano jabe */
+    bottom: 20px;
+    left: 20px;
+    color: white;
+}
+
+.farmer-info .role {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.farmer-info h3 {
+    font-size: 23px;
+    margin-top: 5px;
+}
+
+  /* Faq Section */
+.faq-section {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+    gap: 50px;
+    background-color: #E9F1EE;
+}
+
+.faq-bg {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+    gap: 50px;
+    background-color: #E9F1EE;
+}
+
+.faq-image {
+    position: relative;
+}
+
+.faq-image img {
+    border-radius: 15px;
+}
+
+.faq-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.faq-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    line-height: 1.2;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    cursor: pointer;
+}
+
+.faq-question span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.faq-question i {
+    color: #4BAF47;
+    transition: tranform 0.3s ease;
+}
+
+.faq-answer {
+    max-height: 0; /* max height korle hide hobe */
+    overflow: hidden; /* overflow hidden korlew sob gulo hide hobe */
+    transition: max-height 0.3s ease;
+}
+
+.faq-answer p {
+    padding-bottom: 20px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 200px;  /* ei code ti js code deyar por kaj korbe */
+}
+
+.faq-item.active .faq-question i {
+    transform: rotate(45deg);   /* ei code ti js code deyar por kaj korbe */
+}
+
+  /* Projects Section */
+.gallery-section {
+    padding: 6rem;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header span {
+    color: #4BAF47;
+    font-size: 16px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.section-header h2 {
+    font-size: 42px;
+    color: #333;
+    font-weight: 700;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    grid-auto-rows: 300px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.gallery-item.large {
+    grid-column: span 2;  /* grid column er 2 image er jayga nibe 1 image e (span 2)*/
+    grid-row: span 1;
+}
+
+.gallery-item.small {
+    grid-column: span 1; /* ei code ti na korlew hoto tobe responsive er jonno jorury */
+    grid-row: span 1;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease; /*eta hover code korle kaj korbe */
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    color: white;
+}
+
+.overlay span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #F7C35F;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.overlay h3 {
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0;
+}
+
+  /* Market Section */
+.market-section {
+    width: 100%;
+    padding: 5rem;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: #E9F1EE;
+}
+
+.market-content {
+    width: 600px;
+    height: 500px;
+    padding: 3rem;
+    background-color: #49A760;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    border-radius: 15px;
+}
+
+.market-content h2 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.market-content p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.discover-btn {
+    padding: 11px 29px;
+    color: white;
+    background: none;
+    border: 2px solid white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.discover-btn:hover {
+    background: white;
+    color: #49A760;
+}
+
+.market-visual {
+    position: relative;
+}
+
+.market-visual img {
+    width: 100%;
+    margin: auto;
+}
+
+.bedges {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;   
+}
+
+.bedges img {
+    width: 80px;
+    height: 80px;
+}
+
+  /* Blog Section */
+.blog-section {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+    padding: 4rem;
+    background-color: #fff;
+}
+
+.blog-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.blog-header span {
+    color: #4BAF47;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.blog-header h2 {
+    font-size: 42px;
+    color: #333;
+    font-weight: 700;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.blog-feature {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.blog-feature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.blog-feature:hover img {
+    transform: scale(1.1);
+}
+
+.blog-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 40px;
+    color: white;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.blog-content h3 {
+    font-size: 23px;
+    color: white;
+}
+
+.blog-content p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 11px;
+}
+
+.blog-content a {
+    text-decoration: none;
+    color: #49A759;
+}
+
+.blog-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.bcard {
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.bcard img {
+    width: 45%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.bcard:hover img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: 30px;
+    flex: 1;
+    position: relative;
+}
+
+.date-badge {
+    position: absolute;
+    top: 3px;
+    right: 1px;
+    background: #be9547;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.date-badge .day {
+    font-size: 23px;
+    font-weight: 700;
+    display: block;
+    line-height: 1;
+    color: #1e1e1e;
+}
+
+.date-badge .month {
+    font-size: 14px;
+    color: white;
+}
+
+.post-data {
+    display: flex;
+    gap: 15px;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card-content h3 {
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    color: #1e1e1e;
+}
+
+.card-content a {
+    text-decoration: none;
+    color: #49A759;
+}
+
+  /* Footer Section */
+.main-footer {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 80px 5% 30px;
+}
+
+.footer-content {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-logo img {
+    max-width: 300px;
+    height: 50px;
+}
+
+.footer-logo p {
+    color: #999;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-link {
+    display: flex;
+    gap: 15px;  
+}
+
+.social-link a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-link a:hover {
+    color: #49A759;
+}
+
+.footer-links h3,
+.footer-news h3,
+.footer-contact h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0; 
+}
+
+.footer-links ul li {
+    margin-bottom: 15px;
+}
+
+.footer-links ul li a {
+    color: #999;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #49A759;
+}
+
+.news-item {
+    margin-bottom: 20px;
+    color: #999;
+}
+
+.news-item span {
+    color: #319e76;
+}
+
+.contact-info p {
+    color: #999;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.news-latter {
+    display: flex;
+    margin-top: 20px;
+}
+
+.news-latter input {
+    flex: 1;
+    padding: 11px;
+    background: white;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.news-latter button {
+    padding: 11px 20px;
+    background: #4BAF47;
+    border: none;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.news-latter button:hover {
+    background: #1F4E3D;
+}
+
+.footer-bottom {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 30px;
+    border-top: 1px solid color #2a2a2a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #999;
+}
+
+.foot-link a {
+    color: #999;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.foot-link a:hover {
+    color: #1F4E3D;
+}
+
+
+
+/* Responsive code */
+@media (max-width: 768px) {
+    header {
+        padding: 1rem;
+    }
+
+    .social-icons,
+    .menu-links,
+    .contact-num {
+        display: none;
+    }
+
+    .organic-content {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .organic-text {
+        padding: 20px 10px;
+        width: 85%;
+    }
+
+    .choose-section {
+        flex-direction: column;
+    }
+
+    .choose-list {
+        width: 100%;
+        padding: 50px 20px;
+        align-items: center;
+    }
+
+    .feature {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .stats-content {
+        padding: 50px 20px;
+    }
+
+    .stat-video {
+        flex-direction: column;
+    }
+
+    .products-section {
+        padding: 50px 20px;
+    }
+
+    .products-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .products-cards {
+        flex-direction: column;
+    }
+
+    .cards {
+        width: 300px;
+        height: 400px;
+        margin: 0 auto;
+    }
+
+    .timeline {
+        width: 100%;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .timeline-section {
+        padding: 50px 20px;
+    }
+
+    .year {
+        font-size: 1.5rem;
+    }
+
+    .event {
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .faq-section {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .faq-image img {
+        width: 300px;
+        height: auto;
+    }
+
+    .faq-bg {
+        flex-direction: column;
+    }
+
+    .faq-content {
+        width: 300px;
+    }
+
+    .faq-content h2 {
+        font-size: 2rem;
+        margin-bottom: 0px;
+    }
+
+    .gallery-section {
+        padding: 50px 20px;
+        width: 100%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item.large {
+        grid-column: span 1;
+    }
+
+    .market-section {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .market-content {
+        width: 100%;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .blog-section {
+        padding: 50px 20px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-feature {
+        height: 400px;
+    }
+
+    .bcard {
+        flex-direction: column;
+    }
+
+    .bcard img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .main-footer {
+        padding: 50px 20px 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1 fr;
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        width: 100%;
+    }
+}
